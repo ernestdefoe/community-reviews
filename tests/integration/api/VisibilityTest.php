@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace ErnestDefoe\CommunityReviews\Tests\integration\api;
 
-use ErnestDefoe\CommunityReviews\Tests\integration\ReviewsTestCase;
 use ErnestDefoe\CommunityReviews\Model\Review;
+use ErnestDefoe\CommunityReviews\Tests\integration\ReviewsTestCase;
 use Flarum\Group\Group;
 use PHPUnit\Framework\Attributes\Test;
 
