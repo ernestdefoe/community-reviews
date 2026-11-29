@@ -45,7 +45,7 @@ class ItemsTest extends ReviewsTestCase
     {
         $missing = $this->addItem(2, ['review' => $this->review(['scores' => [['criterionId' => 1, 'score' => 5, 'comment' => 'ok']]])]);
         $this->assertSame(422, $missing->getStatusCode());
-        $this->assertStringContainsString('score_missing', (string) $missing->getBody());
+        $this->assertSame($this->trans('score_missing', ['criterion' => 'Efficiency']), json_decode((string) $missing->getBody(), true)['errors'][0]['detail']);
 
         $noComment = $this->addItem(2, ['review' => $this->review(['scores' => [
             ['criterionId' => 1, 'score' => 5, 'comment' => 'ok'], ['criterionId' => 2, 'score' => 3],
@@ -122,5 +122,11 @@ class ItemsTest extends ReviewsTestCase
         $this->assertSame(7, (int) $row->view_count);
 
         $this->assertSame(403, $this->send($this->request('POST', "/api/review-items/$target/merge", ['authenticatedAs' => 2, 'json' => ['targetId' => $target]]))->getStatusCode());
+    }
+
+    /** A message as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-community-reviews.api.'.$key, $params);
     }
 }
