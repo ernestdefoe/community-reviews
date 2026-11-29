@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace ErnestDefoe\CommunityReviews\Gdpr;
 
+use ErnestDefoe\CommunityReviews\Aggregates;
 use ErnestDefoe\CommunityReviews\Model\Comment;
 use ErnestDefoe\CommunityReviews\Model\Photo;
 use ErnestDefoe\CommunityReviews\Model\Review;
-use ErnestDefoe\CommunityReviews\Aggregates;
 use Flarum\Gdpr\Data\Type;
 
 /**

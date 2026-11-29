@@ -6,8 +6,8 @@ namespace ErnestDefoe\CommunityReviews;
 
 use ErnestDefoe\CommunityReviews\Model\Comment;
 use ErnestDefoe\CommunityReviews\Model\Review;
-use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Formatter\Formatter;
+use Flarum\Foundation\AbstractServiceProvider;
 
 /** Reviews and comments are formatted like posts (Markdown, BBCode, emoji): the same formatter, set once. */
 class ServiceProvider extends AbstractServiceProvider

@@ -73,8 +73,8 @@ class ReportResource extends AbstractDatabaseResource
                 ->query(function (Builder $query, $pagination, Context $context) {
                     $query->whereNull('community_review_reports.resolved_at')->orderByDesc('community_review_reports.created_at');
                     if ($pagination instanceof OffsetPagination) {
-            $pagination->apply($query);
-        }
+                        $pagination->apply($query);
+                    }
 
                     return $context->withQuery($query);
                 }),

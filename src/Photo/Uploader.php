@@ -55,6 +55,7 @@ class Uploader
         $row->width = $width;
         $row->height = $height;
         $row->created_at = Carbon::now();
+
         try {
             $row->save();
         } catch (\Throwable $e) {
