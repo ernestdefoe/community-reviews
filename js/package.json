@@ -14,6 +14,7 @@
     "@flarum/prettier-config": "^1.0.0",
     "flarum-tsconfig": "^2.0.0",
     "flarum-webpack-config": "^3.1.0",
+    "format-message": "^6.2.4",
     "prettier": "^3.9.10",
     "typescript": "^5.9.3",
     "webpack": "^5.0.0",

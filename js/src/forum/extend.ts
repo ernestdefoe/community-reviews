@@ -7,6 +7,7 @@ import Comment from './models/Comment';
 import Report from './models/Report';
 import app from 'flarum/forum/app';
 import Notification from 'flarum/forum/components/Notification';
+import username from 'flarum/common/helpers/username';
 import type Mithril from 'mithril';
 import { t, ui } from './util';
 
@@ -35,7 +36,7 @@ function notificationComponent(type: string) {
     }
     content(): Mithril.Children {
       const subject = this.attrs.notification.subject() as Review | Comment | null;
-      return t(`notifications.${type}`, { user: this.attrs.notification.fromUser(), item: subject?.itemName?.() || '' });
+      return t(`notifications.${type}`, { name: username(this.attrs.notification.fromUser()), item: subject?.itemName?.() || '' });
     }
     excerpt(): Mithril.Children {
       return null;
