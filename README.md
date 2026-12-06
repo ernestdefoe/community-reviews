@@ -80,6 +80,6 @@ anonymised or deleted with them.
 - [Packagist](https://packagist.org/packages/ernestdefoe/community-reviews)
 - [Download page](https://ernestdefoe.online/downloads/f/community-reviews)
 - [Knowledge base](https://ernestdefoe.online/kb/ext-community-reviews)
-- [Try it on the showcase](https://ernestdefoe.dev/reviews)
+- [Try it on the showcase](https://showcase.ernestdefoe.online/reviews)
 
 MIT licensed. ☕ If you like the things I have built, consider [buying me a coffee](https://buymeacoffee.com/ernestdefoe).
