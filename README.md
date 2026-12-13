@@ -46,9 +46,11 @@ grid.
 
 ```sh
 composer require ernestdefoe/community-reviews
-php flarum migrate
+php flarum extension:enable ernestdefoe-community-reviews
 php flarum cache:clear
 ```
+
+Enabling runs its migrations; you can enable **Community Reviews** in the admin panel instead of with the command.
 
 Then add your categories and their criteria in the admin page. Run Flarum's scheduler (`php flarum schedule:run` every
 minute from cron) so unused photo uploads are cleaned up daily.
@@ -71,7 +73,8 @@ anonymised or deleted with them.
 - Compare up to three products side by side.
 - The latest reviews as a Page Builder block, a Bespoke zone widget and a FoF widget (the widget under the discussion
   list is already there).
-- Renown XP for writing a review (built on Renown's side).
+- Renown XP for writing a review. Community Reviews already fires a `ReviewSaved` event when a review is written or
+  edited, but Renown 1.6.0 does not listen for it yet, so installing Renown alongside awards no review XP today.
 
 ## Links
 
