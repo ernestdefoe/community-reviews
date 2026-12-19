@@ -7,10 +7,10 @@
 .CRAdmin-tree { ul { list-style: none; margin: 0 0 10px; padding: 0; border: 1px solid var(--control-bg); border-radius: 8px; overflow: hidden; }
   li { display: flex; align-items: center; border-bottom: 1px solid var(--control-bg); &:last-child { border-bottom: 0; } }
   li.is-active { background: var(--control-bg); }
-  li.is-child .CRAdmin-treeItem { padding-left: 30px; font-weight: 500; } }
-.CRAdmin-treeItem { flex: 1; min-width: 0; text-align: left; border: 0; background: none; padding: 9px 12px; color: var(--text-color); font-weight: 600; cursor: pointer;
+  li.is-child .CRAdmin-treeItem { padding-inline-start: 30px; font-weight: 500; } }
+.CRAdmin-treeItem { flex: 1; min-width: 0; text-align: start; border: 0; background: none; padding: 9px 12px; color: var(--text-color); font-weight: 600; cursor: pointer;
   i { width: 18px; color: var(--muted-color); } }
-.CRAdmin-count { float: right; color: var(--muted-color); font-weight: 500; font-size: 12px; }
+.CRAdmin-count { float: inline-end; color: var(--muted-color); font-weight: 500; font-size: 12px; }
 .CRAdmin-move { display: flex; }
 .CRAdmin-add { display: flex; gap: 8px; margin-top: 8px; .FormControl { flex: 1; min-width: 0; } }
 .CRAdmin-detail { min-width: 0; }
